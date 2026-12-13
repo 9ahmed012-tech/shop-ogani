@@ -1,0 +1,238 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    border-bottom: 1px solid rgb(128, 122, 122);
+
+}
+header p{
+    background-color: black;
+    display: flex;
+    color:rgb(148, 141, 141);
+    font-size: 14px;
+    justify-content: center;
+    padding: 13px;
+
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 25px;
+}
+
+nav h1{
+    color: rgb(139, 129, 129);
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+ul a{
+    text-decoration: none;
+
+}
+
+.nav-icons {
+    display: flex;
+    align-items:center;
+    gap: 20px;
+}
+
+.nav-icons img {
+    width: 20px;
+    height: 20px;
+}
+.hero {
+    display: flex;
+    gap: 25px;
+    margin: 25px;
+}
+
+.menu {
+    width: 250px;
+}
+
+.menu-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(124, 194, 55);
+    padding: 18px;
+    color: white;
+}
+
+.menu-title img {
+    width: 18px;
+    height: 18px;
+}
+
+.menu-title h2 {
+    font-size: 18px;
+}
+
+.menu p {
+    line-height: 2.5;
+    padding: 15px;
+    color: rgb(100, 100, 100);
+}
+
+.shop-area {
+    width: 75%;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.search h3 {
+    font-size: 15px;
+}
+
+.search img {
+    width: 18px;
+    height: 18px;
+}
+
+.search button:first-of-type {
+    flex: 1;
+    padding: 12px;
+    background-color: white;
+    border: none;
+}
+
+.search button:nth-of-type(2) {
+    padding: 12px 25px;
+    background-color: rgb(124, 194, 55);
+    color: white;
+    border: none;
+}
+
+
+
+.Shop {
+    height: 400px;
+    background-image: url("image/cat-vegetables.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 70px;
+}
+
+.shop-text {
+    color: white;
+}
+
+.shop-text h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.shop-text p {
+    margin: 10px 0;
+}
+
+.shop-text button {
+    background-color: rgb(124, 194, 55);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+}
+.charset{
+    background-color: rgb(236, 235, 235);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin: 40px;
+    padding: 20px;
+    
+}
+.charset img{
+    width: 20px;
+    height: 20px;
+    background-color:rgb(128, 231, 128);
+    border-radius: 50px;
+}
+.charset h2{
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.charset p{
+    color: #a8a6a6;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.end-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+
+.end-page h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    width: 100%;
+}
+
+.buttons button {
+    width: 170px;
+    height: 170px;
+    border: none;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 15px;
+    background-color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    color: rgb(100, 100, 100);
+}
+
+
+.btn1 {
+    background-image: url("image/cat-vegetables.jpg");
+}
+
+.btn2 {
+    background-image: url("image/cat-fruit.jpg");
+}
+
+.btn3 {
+    background-image: url("image/cat-berries.jpg");
+}
+
+.btn4 {
+    background-image: url("image/cat-dairy.jpg");
+}
+
+.btn5 {
+    background-image: url("image/cat-pantry.jpg");
+}
+
+.btn6 {
+    background-image: url("image/cat-boxes.jpg");
+}
+.end-page p{
+    color: #979292;
+    margin-top: 125px;
+    font-size: 20px;
+}
+.end-page h3{
+    margin-top: 5px;
+    font-size: 50px;
+}
